@@ -94,7 +94,7 @@ Alternatively, open the project in IntelliJ IDEA, open `Main.java` and click the
 
 ### Program output
 
-![Program output](C:\Users\user\Pictures\Screenshots\output.png)
+![Program output](docs/screenshots/output.png)
 
 The screenshot demonstrates:
 
